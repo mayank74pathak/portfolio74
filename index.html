@@ -1,781 +1,191 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mayank Pathak — Portfolio</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mayank Pathak, AI Engineer</title>
+<meta name="claude:search" content="A personal portfolio website for an AI engineer, showing LLM, RAG and MCP projects, work experience, skills, education and publications. Visitors read about projects and open their GitHub repositories and live demos. Bold poster style with condensed type, black and white with a vermilion accent and a diagram of an AI agent loop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#0e0e0e,#f3eeea);--mute:light-dark(#5b5753,#b3aaa3);--line:light-dark(#e3e0dc,#2c2420);--acc:light-dark(#ff4a1c,#ff6a3f);--card:light-dark(#f6f4f1,#1b1411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:clamp(34px,5vw,52px);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-      :root {
-        --bg: #f7f6f2;
-        --surface: #ffffff;
-        --text: #1a1a1a;
-        --muted: #6b6b6b;
-        --subtle: #b0afa8;
-        --border: #e0deda;
-        --accent: #2a5cff;
-        --accent-light: #e8edff;
-        --tag-bg: #efefeb;
-      }
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+nav b{font:800 22px "Sofia Sans Condensed",sans-serif}nav .l{display:flex;gap:4px;overflow-x:auto}
+nav .l a{flex:none;text-decoration:none;padding:10px 12px;font-size:15px;color:var(--mute)}nav .l a:hover{color:var(--acc)}
+@media(max-width:700px){nav .l{display:none}}
+</style>
+<nav><div class="wrap"><b>Mayank Pathak</b><div class="l"><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
 
-      body {
-        font-family: "DM Sans", sans-serif;
-        background: var(--bg);
-        color: var(--text);
-        font-size: 15px;
-        line-height: 1.6;
-      }
+<style>
+.hero{padding:56px 0 64px;border:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(56px,9vw,112px);letter-spacing:-.01em}.hero h1 span{color:var(--acc)}
+.role{font:600 clamp(22px,3vw,30px) "Sofia Sans Condensed",sans-serif;margin:10px 0 18px}
+.hero p{color:var(--mute);max-width:56ch;margin:0 0 26px}.cta{display:flex;flex-wrap:wrap;gap:12px}
+.fig{background:#0e0e0e;color:#f3eeea;border-radius:20px;padding:20px 20px 12px}
+.fig svg{width:100%;height:auto;display:block}.fig small{display:block;color:#b3aaa3;font-size:13px;margin-top:6px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>AI Engineer<span>.</span></h1>
+    <div class="role">LLMs · RAG · MCP agents · full-stack</div>
+    <p>M.Tech (AI) graduate from Delhi Technological University. I build LLM, RAG and full-stack applications with Python, FastAPI and React, from MCP tool servers to Dockerized services with CI. Currently AI Researcher &amp; Assistant Professor at Reducate.ai, building AI for personalized learning.</p>
+    <div class="cta"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="https://github.com/mayank74pathak">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mayank74pathak/">LinkedIn</a></div>
+  </div>
+  <figure class="fig" style="margin:0">
+    <svg viewBox="0 0 560 360" role="img" aria-label="Agent loop: user request goes to a FastAPI backend, which calls the OpenAI Responses API; the model calls MCP tools for attractions and budget, up to 6 rounds, then returns an itinerary.">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff4a1c"/></marker></defs>
+      <g font-family="Instrument Sans,sans-serif" font-size="14" fill="#f3eeea">
+        <rect x="10" y="30" width="130" height="64" rx="12" fill="#2a2320"/><text x="75" y="58" text-anchor="middle" font-weight="600">Trip request</text><text x="75" y="78" text-anchor="middle" font-size="12" fill="#b3aaa3">React 19 UI</text>
+        <rect x="215" y="30" width="130" height="64" rx="12" fill="#2a2320"/><text x="280" y="58" text-anchor="middle" font-weight="600">FastAPI</text><text x="280" y="78" text-anchor="middle" font-size="12" fill="#b3aaa3">JWT · Pydantic</text>
+        <rect x="420" y="30" width="130" height="64" rx="12" fill="#ff4a1c"/><text x="485" y="58" text-anchor="middle" font-weight="600" fill="#fff">OpenAI</text><text x="485" y="78" text-anchor="middle" font-size="12" fill="#fff">Responses API</text>
+        <rect x="300" y="200" width="250" height="110" rx="12" fill="none" stroke="#ff4a1c" stroke-width="2" stroke-dasharray="6 5"/>
+        <text x="425" y="226" text-anchor="middle" font-weight="600">MCP server (FastMCP)</text>
+        <rect x="318" y="242" width="104" height="48" rx="8" fill="#2a2320"/><text x="370" y="271" text-anchor="middle" font-size="12.5">find attractions</text>
+        <rect x="430" y="242" width="104" height="48" rx="8" fill="#2a2320"/><text x="482" y="271" text-anchor="middle" font-size="12.5">cost vs budget</text>
+        <rect x="10" y="226" width="200" height="84" rx="12" fill="#f3eeea"/><text x="110" y="258" text-anchor="middle" font-weight="600" fill="#0e0e0e">Day-by-day itinerary</text><text x="110" y="282" text-anchor="middle" font-size="12" fill="#5b5753">+ cost &amp; budget summary</text>
+        <path d="M140 62H211M345 62H416" stroke="#ff4a1c" stroke-width="2.5" marker-end="url(#ar)"/>
+        <path d="M470 94V196" stroke="#ff4a1c" stroke-width="2.5" marker-end="url(#ar)"/><path d="M505 196V98" stroke="#ff4a1c" stroke-width="2.5" marker-end="url(#ar)"/>
+        <text x="410" y="150" text-anchor="end" font-size="12.5" fill="#b3aaa3">tool calls,</text><text x="410" y="167" text-anchor="end" font-size="12.5" fill="#b3aaa3">up to 6 rounds</text>
+        <path d="M420 80C300 140 200 150 140 222" fill="none" stroke="#f3eeea" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#ar)"/>
+      </g>
+    </svg>
+    <small>How the agent in my AI travel planner works: the backend discovers MCP tools at runtime and hands them to the model as function calls.</small>
+  </figure>
+</div></section>
 
-      a {
-        color: var(--accent);
-        text-decoration: none;
-      }
-      a:hover {
-        text-decoration: underline;
-      }
+<style>
+.job{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px}
+.job h3{font-size:28px}.job .m{color:var(--mute);font-size:15px}.job .t{color:var(--acc);font-weight:600;margin-top:4px}
+ul.b{margin:0;padding-left:20px}ul.b li{margin-bottom:10px}ul.b b{font-weight:600}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+<section id="work"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job">
+    <div><h3>Reducate.ai</h3><div class="m">Coding Pro · Delhi NCR</div><div class="t">AI Researcher &amp; Assistant Professor</div><div class="m">July 2025 – Present</div></div>
+    <ul class="b">
+      <li>Developed <b>AI-powered personalized learning solutions</b> using knowledge tracing, adaptive assessments and recommendation techniques to identify student knowledge gaps and personalize learning paths.</li>
+      <li>Implemented <b>LLM-based tutoring and doubt-solving systems</b> using RAG, Socratic prompting and multimodal AI, with automated educational content generation, including MCQs, hints and explanations.</li>
+      <li>Developed <b>automated assessment and learning analytics solutions</b> for programming evaluation, student performance tracking, engagement analysis and personalized feedback.</li>
+    </ul>
+  </div>
+</div></section>
 
-      /* NAV */
-      nav {
-        position: sticky;
-        top: 0;
-        z-index: 100;
-        background: rgba(247, 246, 242, 0.92);
-        backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--border);
-        padding: 0 2rem;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        height: 56px;
-      }
-      .nav-name {
-        font-family: "DM Serif Display", serif;
-        font-size: 18px;
-        color: var(--text);
-      }
-      .nav-links {
-        display: flex;
-        gap: 20px;
-      }
-      .nav-links a {
-        font-size: 13px;
-        color: var(--muted);
-      }
-      .nav-links a:hover {
-        color: var(--text);
-        text-decoration: none;
-      }
+<style>
+#projects{background:#0e0e0e;color:#f3eeea;border:0}#projects h2 span{color:#ff4a1c}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.pc{background:#1d1816;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.pc h3{font-size:30px}.pc .tg{display:flex;flex-wrap:wrap;gap:6px}.pc .tg span{font-size:13px;padding:4px 10px;border-radius:999px;background:#2c2420;color:#e6ddd6}
+.pc ul{margin:0;padding-left:18px;color:#d6cdc6;font-size:15.5px}.pc li{margin-bottom:8px}
+.pc .lk{display:flex;gap:10px;margin-top:auto;flex-wrap:wrap}.pc .lk a{border-color:#f3eeea;min-height:44px}
+.pc.big{grid-column:1/-1;border:2px solid #ff4a1c}
+.st{font:800 clamp(40px,5vw,60px) "Sofia Sans Condensed",sans-serif;color:#ff4a1c;line-height:1}
+.stats{display:flex;flex-wrap:wrap;gap:28px}.stats div{font-size:14px;color:#b3aaa3}
+</style>
+<section id="projects"><div class="wrap">
+  <h2>Projects<span>.</span></h2>
+  <div class="pg" id="pg"></div>
+</div></section>
 
-      /* LAYOUT */
-      main {
-        max-width: 820px;
-        margin: 0 auto;
-        padding: 0 1.5rem 4rem;
-      }
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 36px}
+.sk div{padding:18px 0;border-bottom:1px solid var(--line)}.sk h3{font-size:22px;margin-bottom:8px}
+.sk p{margin:0;color:var(--mute)}.sk .hot{color:var(--ink)}
+</style>
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
 
-      /* HERO */
-      .hero {
-        padding: 4rem 0 2.5rem;
-      }
-      .hero-badge {
-        display: inline-block;
-        font-size: 11px;
-        font-weight: 500;
-        padding: 4px 12px;
-        border-radius: 99px;
-        background: var(--accent-light);
-        color: var(--accent);
-        margin-bottom: 1rem;
-        letter-spacing: 0.04em;
-      }
-      .hero h1 {
-        font-family: "DM Serif Display", serif;
-        font-size: clamp(32px, 6vw, 48px);
-        line-height: 1.15;
-        color: var(--text);
-        margin-bottom: 1rem;
-      }
-      .hero p {
-        font-size: 15px;
-        color: var(--muted);
-        max-width: 520px;
-        margin-bottom: 1.5rem;
-      }
-      .hero-links {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-      }
-      .btn {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        font-size: 13px;
-        font-weight: 500;
-        padding: 8px 16px;
-        border-radius: 8px;
-        border: 1px solid var(--border);
-        background: var(--surface);
-        color: var(--text);
-        cursor: pointer;
-        transition:
-          background 0.15s,
-          border-color 0.15s;
-      }
-      .btn:hover {
-        background: var(--tag-bg);
-        border-color: #ccc;
-        text-decoration: none;
-      }
-      .btn-primary {
-        background: var(--accent);
-        color: #fff;
-        border-color: var(--accent);
-      }
-      .btn-primary:hover {
-        background: #1a47e0;
-        border-color: #1a47e0;
-      }
+<style>
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.ed .c{background:var(--card);border-radius:18px;padding:24px}.ed h3{font-size:26px}.ed .m{color:var(--mute);font-size:15px}
+.ed .n{font:800 44px "Sofia Sans Condensed",sans-serif;color:var(--acc);line-height:1;margin-top:12px}
+.pubs{margin-top:44px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.pubs h3{font-size:26px;margin-bottom:12px}
+</style>
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="ed">
+    <div class="c"><h3>Delhi Technological University</h3><div>M.Tech, CSE (Artificial Intelligence)</div><div class="m">Delhi · 2023 – 2025</div><div class="n">8.16 <small style="font-size:18px">CGPA</small></div></div>
+    <div class="c"><h3>Mumbai University</h3><div>B.E., Information Technology</div><div class="m">Mumbai · 2016 – 2020</div><div class="n">70.2%</div></div>
+  </div>
+  <div class="pubs">
+    <div><h3>Publications</h3><ul class="b">
+      <li><a href="https://drive.google.com/file/d/1Qbi61N5_6gKuBKkgSdV4YGJIYh1Qg9oY/view">Smart Home Automation using Computer Vision and Segmented Image Processing based on IoT</a> (IEEE)</li>
+      <li><a href="https://drive.google.com/file/d/1sNifWIZSGxg0Jnk8LrM9mQwWp2UComrF/view?usp=sharing">Implementation of Credit Card Fraud Detection Using GAN Oversampling</a></li>
+    </ul></div>
+    <div><h3>Coding &amp; certification</h3><ul class="b">
+      <li><a href="https://codolio.com/profile/tC2Ew83t">450+ problems solved</a> on LeetCode and GeeksforGeeks</li>
+      <li><a href="https://www.coursera.org/account/accomplishments/certificate/5UD9ZTADONPL">Generative AI with Large Language Models</a>, Coursera</li>
+    </ul></div>
+  </div>
+</div></section>
 
-      /* SECTION */
-      section {
-        padding: 2.5rem 0;
-        border-top: 1px solid var(--border);
-      }
-      .section-label {
-        font-size: 11px;
-        font-weight: 500;
-        color: var(--subtle);
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        margin-bottom: 1.25rem;
-      }
+<style>
+#contact{background:var(--acc);color:#fff;border:0}#contact h2{font-size:clamp(44px,7vw,84px);margin-bottom:14px}
+#contact p{max-width:60ch;margin:0 0 26px;font-size:18px}#contact .btn{border-color:#fff}#contact .btn.w{background:#fff;color:#0e0e0e}
+footer{padding:22px 0;font-size:14px;color:var(--mute)}
+</style>
+<section id="contact"><div class="wrap">
+  <h2>Let's build something.</h2>
+  <p>Open to AI/ML engineer, AI researcher and backend roles. The fastest way to reach me is email: <b>mayank74pathak@gmail.com</b></p>
+  <div class="cta"><a class="btn w" href="mailto:mayank74pathak@gmail.com">Email me</a><a class="btn" href="https://github.com/mayank74pathak">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mayank74pathak/">LinkedIn</a></div>
+</div></section>
+<footer><div class="wrap">© 2026 Mayank Pathak</div></footer>
 
-      /* SKILLS */
-      .skills-wrap {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-      .skill {
-        font-size: 13px;
-        padding: 5px 14px;
-        border-radius: 99px;
-        background: var(--tag-bg);
-        color: var(--muted);
-        border: 1px solid var(--border);
-      }
-
-      /* PROJECTS */
-      .projects-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-        gap: 14px;
-      }
-      .project-card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 1.25rem;
-        transition:
-          box-shadow 0.2s,
-          transform 0.2s;
-      }
-      .project-card:hover {
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
-        transform: translateY(-2px);
-      }
-      .project-top {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-start;
-        margin-bottom: 6px;
-      }
-      .project-name {
-        font-size: 14px;
-        font-weight: 500;
-        color: var(--text);
-      }
-      .project-ext {
-        display: flex;
-        gap: 10px;
-      }
-      .project-ext a {
-        font-size: 12px;
-        color: var(--accent);
-      }
-      .project-desc {
-        font-size: 13px;
-        color: var(--muted);
-        line-height: 1.65;
-        margin-bottom: 10px;
-      }
-      .tags {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 6px;
-      }
-      .tag {
-        font-size: 11px;
-        padding: 3px 9px;
-        border-radius: 5px;
-        background: var(--tag-bg);
-        color: var(--muted);
-      }
-
-      /* EXPERIENCE */
-      .exp-item {
-        padding: 1rem 0;
-        border-bottom: 1px solid var(--border);
-      }
-      .exp-item:last-child {
-        border-bottom: none;
-      }
-      .exp-row {
-        display: flex;
-        justify-content: space-between;
-        align-items: baseline;
-        margin-bottom: 2px;
-      }
-      .exp-role {
-        font-size: 14px;
-        font-weight: 500;
-      }
-      .exp-date {
-        font-size: 12px;
-        color: var(--subtle);
-      }
-      .exp-org {
-        font-size: 13px;
-        color: var(--accent);
-        margin-bottom: 5px;
-      }
-      .exp-desc {
-        font-size: 13px;
-        color: var(--muted);
-        line-height: 1.65;
-      }
-
-      /* EDUCATION */
-      .edu-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 12px;
-      }
-      .edu-card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 1rem 1.15rem;
-      }
-      .edu-degree {
-        font-size: 14px;
-        font-weight: 500;
-        margin-bottom: 3px;
-      }
-      .edu-inst {
-        font-size: 13px;
-        color: var(--muted);
-        margin-bottom: 4px;
-      }
-      .edu-meta {
-        font-size: 12px;
-        color: var(--subtle);
-      }
-
-      /* STATS */
-      .stats-row {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-      }
-      .stat-card {
-        flex: 1;
-        min-width: 140px;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 1rem 1.1rem;
-      }
-      .stat-label {
-        font-size: 11px;
-        color: var(--subtle);
-        margin-bottom: 4px;
-      }
-      .stat-val {
-        font-family: "DM Serif Display", serif;
-        font-size: 26px;
-        color: var(--text);
-      }
-
-      /* PUBLICATIONS */
-      .pub-list {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-      }
-      .pub {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 1rem 1.1rem;
-        font-size: 13px;
-        color: var(--muted);
-        line-height: 1.65;
-      }
-      .pub strong {
-        color: var(--text);
-        font-weight: 500;
-      }
-      .pub a {
-        font-size: 12px;
-      }
-
-      /* CERTIFICATIONS */
-      .cert-list {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-      .cert-item {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        font-size: 13px;
-        color: var(--muted);
-        padding: 0.75rem 1rem;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-      }
-      .cert-dot {
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background: var(--accent);
-        flex-shrink: 0;
-      }
-
-      /* FOOTER */
-      footer {
-        border-top: 1px solid var(--border);
-        padding: 2rem 1.5rem;
-        max-width: 820px;
-        margin: 0 auto;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-      footer span {
-        font-size: 12px;
-        color: var(--subtle);
-      }
-      footer a {
-        font-size: 12px;
-        color: var(--accent);
-      }
-
-      /* FADE IN ANIMATION */
-      .fade-in {
-        opacity: 0;
-        transform: translateY(16px);
-        transition:
-          opacity 0.5s ease,
-          transform 0.5s ease;
-      }
-      .fade-in.visible {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      @media (max-width: 600px) {
-        nav {
-          padding: 0 1rem;
-        }
-        .nav-links {
-          gap: 12px;
-        }
-        .projects-grid {
-          grid-template-columns: 1fr;
-        }
-        .stats-row .stat-card {
-          min-width: 120px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <nav>
-      <span class="nav-name">Mayank Pathak</span>
-      <div class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-
-    <main>
-      <!-- HERO -->
-      <div class="hero fade-in">
-        <div class="hero-badge">Open to opportunities</div>
-        <h1>AI/ML Engineer &amp;<br />Full Stack Developer</h1>
-        <p>
-          M.Tech in AI from Delhi Technological University. I build agentic AI
-          systems, full-stack apps, and production-grade backends. GATE 2023 —
-          AIR 5767.
-        </p>
-        <div class="hero-links">
-          <a class="btn btn-primary" href="mailto:mayank74pathak@gmail.com"
-            >Get in touch</a
-          >
-          <a
-            class="btn"
-            href="https://github.com/mayank74pathak"
-            target="_blank"
-            >GitHub</a
-          >
-          <a
-            class="btn"
-            href="https://linkedin.com/in/mayank74pathak"
-            target="_blank"
-            >LinkedIn</a
-          >
-          <a class="btn" href="tel:+918779974069">+91 87799 74069</a>
-        </div>
-      </div>
-
-      <!-- SKILLS -->
-      <section class="fade-in">
-        <div class="section-label">Technical Skills</div>
-        <div class="skills-wrap">
-          <span class="skill">C++</span>
-          <span class="skill">Python</span>
-          <span class="skill">JavaScript</span>
-          <span class="skill">React</span>
-          <span class="skill">Tailwind CSS</span>
-          <span class="skill">ShadCN</span>
-          <span class="skill">Node.js</span>
-          <span class="skill">Express</span>
-          <span class="skill">FastAPI</span>
-          <span class="skill">Streamlit</span>
-          <span class="skill">PostgreSQL</span>
-          <span class="skill">MongoDB Atlas</span>
-          <span class="skill">LangChain</span>
-          <span class="skill">LangGraph</span>
-          <span class="skill">TensorFlow</span>
-          <span class="skill">Keras</span>
-          <span class="skill">Claude AI</span>
-          <span class="skill">AWS EC2</span>
-          <span class="skill">Supabase</span>
-          <span class="skill">Netlify</span>
-          <span class="skill">Render.com</span>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section id="projects" class="fade-in">
-        <div class="section-label">Projects</div>
-        <div class="projects-grid">
-          <div class="project-card">
-            <div class="project-top">
-              <span class="project-name">AI Code Reviewer Bot</span>
-              <div class="project-ext">
-                <a
-                  href="https://github.com/mayank74pathak/ai-pr-fresh"
-                  target="_blank"
-                  >GitHub ↗</a
-                >
-              </div>
-            </div>
-            <p class="project-desc">
-              Automated GitHub PR reviewer triggered by webhooks. Extracts JS
-              patches and posts structured AI-generated reviews as PR comments.
-              Deployed on AWS EC2 with PM2 for persistent uptime.
-            </p>
-            <div class="tags">
-              <span class="tag">Node.js</span>
-              <span class="tag">Express</span>
-              <span class="tag">Groq LLaMA 3.1</span>
-              <span class="tag">AWS EC2</span>
-              <span class="tag">GitHub Webhooks</span>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-top">
-              <span class="project-name">PlanMyTrip AI</span>
-              <div class="project-ext">
-                <a
-                  href="https://github.com/mayank74pathak/PlanmytripAI"
-                  target="_blank"
-                  >GitHub ↗</a
-                >
-                <a
-                  href="https://aitripplanner-htmuk9pwzhhvqer8anhsns.streamlit.app/"
-                  target="_blank"
-                  >Live ↗</a
-                >
-              </div>
-            </div>
-            <p class="project-desc">
-              Agentic trip planner using LangGraph multi-agent workflows.
-              Integrates weather, place search, currency conversion and expense
-              tools to deliver personalised itineraries in real time.
-            </p>
-            <div class="tags">
-              <span class="tag">LangGraph</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">Streamlit</span>
-              <span class="tag">OpenAI</span>
-              <span class="tag">Groq</span>
-              <span class="tag">Python</span>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-top">
-              <span class="project-name">Full Stack URL Shortener</span>
-              <div class="project-ext">
-                <a href="https://github.com/mayank74pathak/url" target="_blank"
-                  >GitHub ↗</a
-                >
-                <a href="https://trimmr74.netlify.app/" target="_blank"
-                  >Live ↗</a
-                >
-              </div>
-            </div>
-            <p class="project-desc">
-              URL shortener with secure auth, click analytics, and geographic
-              tracking. Real-time dashboard shows usage statistics and link
-              performance insights.
-            </p>
-            <div class="tags">
-              <span class="tag">React</span>
-              <span class="tag">ShadCN</span>
-              <span class="tag">Tailwind</span>
-              <span class="tag">Supabase</span>
-              <span class="tag">Netlify</span>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-top">
-              <span class="project-name">Chat with Any PDF (RAG)</span>
-              <div class="project-ext">
-                <a
-                  href="https://github.com/mayank74pathak/Ragchatbypdf"
-                  target="_blank"
-                  >GitHub ↗</a
-                >
-                <a
-                  href="https://adazgrc9ttepkesrbustwe.streamlit.app/"
-                  target="_blank"
-                  >Live ↗</a
-                >
-              </div>
-            </div>
-            <p class="project-desc">
-              PDF conversational AI with FAISS vector indexing for semantic
-              search over 10+ page documents. Sub-3 second responses using
-              HuggingFace embeddings and Groq LLM.
-            </p>
-            <div class="tags">
-              <span class="tag">LangChain</span>
-              <span class="tag">Gemini API</span>
-              <span class="tag">HuggingFace</span>
-              <span class="tag">FAISS</span>
-              <span class="tag">Streamlit</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section id="experience" class="fade-in">
-        <div class="section-label">Experience</div>
-        <div class="exp-item">
-          <div class="exp-row">
-            <span class="exp-role">AI Researcher & Technical Mentor</span>
-            <span class="exp-date">July 2025 – Present</span>
-          </div>
-          <div class="exp-org">Codingpro</div>
-          <div class="exp-desc">
-            Mentoring 500+ students in C, Web Technology, DevOps, OOP in C++,
-            and Computer Networks. Conducting technical interview training
-            sessions and coordinating with recruiters to streamline student
-            hiring.
-          </div>
-        </div>
-      </section>
-
-      <!-- EDUCATION -->
-      <section id="education" class="fade-in">
-        <div class="section-label">Education</div>
-        <div class="edu-grid">
-          <div class="edu-card">
-            <div class="edu-degree">M.Tech CSE (Artificial Intelligence)</div>
-            <div class="edu-inst">Delhi Technological University, Delhi</div>
-            <div class="edu-meta">
-              2023 – 2025 &nbsp;·&nbsp; CGPA 8.16 &nbsp;·&nbsp; Top 5 in cohort
-              (Sem 3, CGPA 8.7)
-            </div>
-          </div>
-          <div class="edu-card">
-            <div class="edu-degree">BE Information Technology</div>
-            <div class="edu-inst">Mumbai University, Mumbai</div>
-            <div class="edu-meta">2016 – 2020 &nbsp;·&nbsp; 70.2%</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- STATS -->
-      <section class="fade-in">
-        <div class="section-label">Highlights</div>
-        <div class="stats-row">
-          <div class="stat-card">
-            <div class="stat-label">LeetCode + GFG Problems</div>
-            <div class="stat-val">450+</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">Students Mentored</div>
-            <div class="stat-val">500+</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">GATE 2023 AIR</div>
-            <div class="stat-val">5767</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-label">M.Tech CGPA (Sem 3)</div>
-            <div class="stat-val">8.7</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PUBLICATIONS -->
-      <section class="fade-in">
-        <div class="section-label">Publications</div>
-        <div class="pub-list">
-          <div class="pub">
-            <strong
-              >Smart Home Automation using Computer Vision and Segmented Image
-              Processing based on IoT</strong
-            ><br />
-            Published in IEEE &nbsp;·&nbsp;
-            <a
-              href="https://drive.google.com/file/d/1Qbi61N5_6gKuBKkgSdV4YGJIYh1Qg9oY/view"
-              target="_blank"
-              >View paper ↗</a
-            >
-          </div>
-          <div class="pub">
-            <strong
-              >Implementation on Credit Card Fraud Detection Using GAN
-              Oversampling</strong
-            ><br />
-            <a
-              href="https://drive.google.com/file/d/1sNifWIZSGxg0Jnk8LrM9mQwWp2UComrF/view?usp=sharing"
-              target="_blank"
-              >View paper ↗</a
-            >
-          </div>
-        </div>
-      </section>
-
-      <!-- CERTIFICATIONS -->
-      <section class="fade-in">
-        <div class="section-label">Certifications</div>
-        <div class="cert-list">
-          <div class="cert-item">
-            <div class="cert-dot"></div>
-            <span
-              >Generative AI with LLM — Coursera &nbsp;<a
-                href="https://www.coursera.org/account/accomplishments/certificate/5UD9ZTADONPL"
-                target="_blank"
-                >↗</a
-              ></span
-            >
-          </div>
-          <div class="cert-item">
-            <div class="cert-dot"></div>
-            <span>AICTE PG Scholarship — GATE 2023 Qualified</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section id="contact" class="fade-in">
-        <div class="section-label">Contact</div>
-        <p style="font-size: 14px; color: var(--muted); margin-bottom: 1rem">
-          I'm open to full-time roles, freelance projects, and collaborations in
-          AI/ML and full-stack development.
-        </p>
-        <div style="display: flex; flex-wrap: wrap; gap: 10px">
-          <a class="btn btn-primary" href="mailto:mayank74pathak@gmail.com"
-            >mayank74pathak@gmail.com</a
-          >
-          <a
-            class="btn"
-            href="https://github.com/mayank74pathak"
-            target="_blank"
-            >GitHub</a
-          >
-          <a
-            class="btn"
-            href="https://linkedin.com/in/mayank74pathak"
-            target="_blank"
-            >LinkedIn</a
-          >
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <span>Mayank Pathak &nbsp;·&nbsp; Ahmedabad, Gujarat</span>
-      <a href="mailto:mayank74pathak@gmail.com">mayank74pathak@gmail.com</a>
-    </footer>
-
-    <script>
-      // Scroll fade-in animation
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.1 },
-      );
-
-      document
-        .querySelectorAll(".fade-in")
-        .forEach((el) => observer.observe(el));
-
-      // Smooth scroll for nav links
-      document.querySelectorAll('a[href^="#"]').forEach((link) => {
-        link.addEventListener("click", (e) => {
-          const target = document.querySelector(link.getAttribute("href"));
-          if (target) {
-            e.preventDefault();
-            target.scrollIntoView({ behavior: "smooth", block: "start" });
-          }
-        });
-      });
-    </script>
-  </body>
+<script>
+{
+const P=[
+ {n:"AI-Powered Travel Planning Platform",big:1,t:["React 19","FastAPI","PostgreSQL","MCP","OpenAI","Docker"],
+  b:["Full-stack trip planner: create, edit and delete trips and generate day-by-day AI itineraries with morning, afternoon and evening plans, estimated costs and a budget summary.",
+     "Model Context Protocol server built with FastMCP over Streamable HTTP, exposing tools for finding attractions and breaking down trip costs; the backend discovers them at runtime and passes them to the OpenAI Responses API as function calls, up to 6 rounds.",
+     "JWT auth with short-lived access tokens, silent refresh and Argon2 hashing; owner-scoped trips and Pydantic validation.",
+     "Docker Compose for database, MCP server, backend and Nginx frontend; Alembic migrations; GitHub Actions CI with Ruff, ESLint and pytest against a mocked LLM."],
+  s:[["70+","pytest tests in CI"],["6","rounds of tool calls"],["4","Dockerized services"]],
+  l:[["GitHub","https://github.com/mayank74pathak/trip-planner"]]},
+ {n:"TalentMatch AI",t:["RAG","Gemini","FastAPI","React","MongoDB Atlas"],
+  b:["AI resume screening and candidate ranking that automates resume analysis and evaluation with Gemini.",
+     "RAG retrieval pipeline with embeddings and semantic search, plus recruiter-controlled Top-K ranking, to match candidates to jobs with AI-driven scoring."],
+  l:[["GitHub","https://github.com/mayank74pathak/ai-resume-screening/tree/main"],["Live demo","https://ai-resume-screening-wkxf-git-main-mayank74pathaks-projects.vercel.app/"]]},
+ {n:"Smart Task Management System",t:["FastAPI","PostgreSQL","Redis","React","TypeScript","Docker"],
+  b:["REST API with JWT auth, role-scoped task ownership and Redis caching to cut database load on paginated queries.",
+     "CSV bulk import, user-isolated file uploads, background task logging and a React + TypeScript frontend with real-time filtering.",
+     "Full stack orchestrated with Docker Compose: FastAPI, PostgreSQL 14, Redis 7."],
+  l:[["GitHub","https://github.com/mayank74pathak/scalable-task-managementfinal"],["Live demo","https://scalable-task-managementfinal.vercel.app/"]]}
+];
+document.getElementById('pg').innerHTML=P.map(p=>`<article class="pc${p.big?' big':''}">
+ <h3>${p.n}</h3><div class="tg">${p.t.map(x=>`<span>${x}</span>`).join('')}</div>
+ ${p.s?`<div class="stats">${p.s.map(s=>`<div><div class="st">${s[0]}</div>${s[1]}</div>`).join('')}</div>`:''}
+ <ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul>
+ <div class="lk">${p.l.map((l,i)=>`<a class="btn${i?'':' p'}" href="${l[1]}">${l[0]}</a>`).join('')}</div></article>`).join('');
+const S=[
+ ["AI & LLM","OpenAI API, Gemini, RAG, Embeddings, Semantic Search, MCP, Function Calling, Scikit-learn",1],
+ ["Languages","Python, C++, Java, JavaScript, TypeScript"],
+ ["Backend","FastAPI, Express, Pydantic, Alembic, JWT Auth, REST APIs"],
+ ["Frontend & data","React, Tailwind, Streamlit; PostgreSQL, MongoDB Atlas, Redis"],
+ ["DevOps & cloud","Docker, GitHub Actions, Nginx, AWS, Render, Vercel, Netlify, Supabase, Neon, Upstash"],
+ ["Tools","GitHub, pytest, Ruff, ESLint, Cursor, Claude, Codex"]];
+document.getElementById('sk').innerHTML=S.map(s=>`<div><h3>${s[0].replace('&','&amp;')}</h3><p class="${s[2]?'hot':''}">${s[1]}</p></div>`).join('');
+}
+</script>
+</body>
 </html>
